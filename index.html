@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profit & Investment Calculator</title>
+<title>Profit, Loss and Investment Calculator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -401,7 +401,7 @@
 
   <div class="app-head anim-enter">
     <span class="badge">Live Unit Economics</span>
-    <h1>Order Economics</h1>
+    <h1>Profit, Loss and Investment Calculator</h1>
     <p>A real-time profit, RTO &amp; capital investment calculator built for Indian COD e-commerce and dropshipping.</p>
   </div>
 
@@ -976,7 +976,7 @@ document.getElementById('btnCopy').addEventListener('click', ()=>{
   const N = inp.totalOrders||100;
   const res = mode==='ecom' ? ecomCalc(inp,N,inp.deliveryRate) : dropCalc(inp,N,inp.deliveryRate);
   const lines = [
-    `Order Economics — ${mode==='ecom'?'E-commerce':'Dropshipping'} mode`,
+    `Profit, Loss and Investment Calculator — ${mode==='ecom'?'E-commerce':'Dropshipping'} mode`,
     `Total Investment Needed: ${fmt(res.totalInvestment)}`,
     `ROI on Investment: ${pct(res.roi)}`,
     `Selling Price: ${fmt(inp.price)}`,
